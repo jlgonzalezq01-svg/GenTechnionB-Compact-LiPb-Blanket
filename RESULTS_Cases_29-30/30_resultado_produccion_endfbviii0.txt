@@ -1,0 +1,49 @@
+=========================================================================
+ REPORTE ENSAYO 30 [PRODUCCIÓN (100M)] - [ENDF-B-VIII.0]
+ Fecha: 2026-12-12 20:35:06 | Tiempo: 3578.0 s
+ Estequiometría: Pb84.3Li15.7 (90% Li-6) | Escudo 15cm B4C+H2O / 10cm WC+H2O | n+gamma
+=========================================================================
+ -> TBR Global (LiPb):               1.19081 +/- 0.00012
+    - Contribución Manto Radial:     0.98513 +/- 0.00009
+    - Contribución Tapa Superior:    0.20568 +/- 0.00005
+ -> Multiplicación Pb Global (n,2n): 0.53267 +/- 0.00008
+ -> Fuga Neutrónica Total (real):    0.01733 +/- 0.00001
+    - Base (Divertor, z=-150 cm):    0.01722 +/- 0.00001
+    - Techo (Tapa, z=+218 cm):       0.00010 +/- 0.00000
+    - Periferia Radial (r=270 cm):   0.00000 +/- 0.00000
+ -> Calor Brazo Híbrido:             2.6055e+05 +/- 1.0738e+02 eV/ns
+ -> Calor Global Imanes:             1.0721e+02 +/- 3.6646e+00 eV/ns
+ -> Calor Pico Local Imanes:         3.1006e-05 +/- 5.5808e-06 eV/(cm3*ns)
+    (Vóxel pico r=240-250 cm, phi=22.5-45.0°, z=-30-30 cm)
+ -> Flujo Rápido Medio (>0.1 MeV):   3.0554e-11 +/- 9.0394e-13 n/(cm2*ns)
+ -> Flujo Rápido Pico (>0.1 MeV):    1.7374e-10 +/- 4.2931e-11 n/(cm2*ns)
+-------------------------------------------------------------------------
+ ESCALADO DE INGENIERÍA EN IMANES SUPERCONDUCTORES:
+  [P_fus =   100 MW | S_n = 3.550e+19 n/s]
+    * Calor total imanes:      0.610 kW
+    * Densidad media imanes:   0.0346 mW/cm3
+    * Densidad PICO imanes:    0.1764 mW/cm3
+    * Flujo rápido medio:      1.085e+09 n/(cm2*s)
+    * Flujo rápido PICO:       6.168e+09 n/(cm2*s)
+  [P_fus =   500 MW | S_n = 1.775e+20 n/s]
+    * Calor total imanes:      3.049 kW
+    * Densidad media imanes:   0.1731 mW/cm3
+    * Densidad PICO imanes:    0.8819 mW/cm3
+    * Flujo rápido medio:      5.424e+09 n/(cm2*s)
+    * Flujo rápido PICO:       3.084e+10 n/(cm2*s)
+-------------------------------------------------------------------------
+ DISTRIBUCIÓN RADIAL BARRIL ACTIVO (Z in [-125, +130] cm):
+ Radio (cm)  | TBR Parcial    | n,2n Parcial   | Calor Vol (eV/cm3/ns)
+-------------------------------------------------------------------------
+ 110.0       | 0.265730       | 0.282274       | 2.2307e+00    
+ 120.0       | 0.207112       | 0.110285       | 1.0959e+00    
+ 130.0       | 0.161818       | 0.042217       | 6.4088e-01    
+ 140.0       | 0.091911       | 0.013635       | 3.4021e-01    
+ 150.0       | 0.093468       | 0.007656       | 2.8106e-01    
+ 160.0       | 0.062950       | 0.002863       | 1.5982e-01    
+ 170.0       | 0.042772       | 0.001058       | 9.5902e-02    
+ 180.0       | 0.021649       | 0.000321       | 4.8072e-02    
+ 190.0       | 0.019662       | 0.000152       | 3.6994e-02    
+ 200.0       | 0.011696       | 0.000056       | 2.0512e-02    
+ 210.0       | 0.006439       | 0.000021       | 1.1426e-02    
+=========================================================================
